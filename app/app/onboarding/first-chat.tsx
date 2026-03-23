@@ -68,7 +68,7 @@ export default function FirstChatScreen() {
   const handleRegister = async () => {
     await AsyncStorage.setItem('onboarding_completed', 'true');
     await AsyncStorage.setItem('pending_session_id', SESSION_ID);
-    router.push('/(auth)/register');
+    router.push('/(auth)/signup');
   };
 
   return (

@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { router } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Button } from '../../components/ui/Button';
@@ -29,6 +29,11 @@ export default function WelcomeScreen() {
           label="はじめる"
           onPress={() => router.push('/onboarding/nickname')}
         />
+        <TouchableOpacity onPress={() => router.push('/(auth)/login')}>
+          <Text style={styles.loginLink}>
+            すでにアカウントをお持ちの方は <Text style={styles.loginLinkBold}>ログイン</Text>
+          </Text>
+        </TouchableOpacity>
         <Text style={styles.disclaimer}>
           ※ このアプリは医療サービスの代替ではありません
         </Text>
@@ -87,6 +92,14 @@ const styles = StyleSheet.create({
     paddingBottom: 24,
     gap: 16,
     alignItems: 'center',
+  },
+  loginLink: {
+    fontSize: 14,
+    color: Colors.textSecondary,
+  },
+  loginLinkBold: {
+    color: Colors.primary,
+    fontWeight: '600',
   },
   disclaimer: {
     fontSize: 11,

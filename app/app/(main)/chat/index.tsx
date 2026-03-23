@@ -19,13 +19,19 @@ export default function ChatScreen() {
   useEffect(() => {
     supabase.auth.getUser().then(({ data }) => {
       if (data.user) {
+        const googleName =
+          data.user.user_metadata?.full_name ||
+          data.user.user_metadata?.name;
         supabase
           .from('profiles')
           .select('display_name')
           .eq('id', data.user.id)
           .maybeSingle()
           .then(({ data: profile }) => {
-            if (profile?.display_name) setUserNickname(profile.display_name);
+            const name = profile?.display_name;
+            setUserNickname(
+              name && name !== 'ユーザー' ? name : googleName || name || ''
+            );
           });
       }
     });

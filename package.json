@@ -1,0 +1,15 @@
+{
+  "name": "cocomi",
+  "private": true,
+  "workspaces": [
+    "app",
+    "backend"
+  ],
+  "scripts": {
+    "app": "npm run start --workspace=app",
+    "backend": "npm run dev --workspace=backend"
+  },
+  "dependencies": {
+    "react-dom": "^19.2.0"
+  }
+}

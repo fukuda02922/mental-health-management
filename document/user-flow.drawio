@@ -1,0 +1,193 @@
+<mxfile host="app.diagrams.net" version="21.0.0">
+  <diagram name="ユーザーフロー" id="user-flow">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- タイトル -->
+        <mxCell id="title" value="Cocomi ユーザーフロー（オンボーディング → 日常利用）" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="20" width="900" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- ===== 初回起動 ===== -->
+        <mxCell id="start" value="アプリ起動" style="ellipse;whiteSpace=wrap;html=1;fillColor=#7B6EA6;strokeColor=#5C5080;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="80" width="120" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="check_onboarding" value="オンボーディング&#xa;完了済み？&#xa;(AsyncStorage)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="430" y="165" width="200" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- ===== オンボーディングフロー ===== -->
+        <mxCell id="onboarding_label" value="🆕 初回ユーザー（未完了）" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;fontColor=#7B6EA6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="290" width="220" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Screen 1 -->
+        <mxCell id="screen1_bg" value="" style="rounded=1;fillColor=#EDEAF5;strokeColor=#7B6EA6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="330" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="screen1_title" value="画面① Welcome" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="333" width="220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="screen1_content" value="🌿 Cocomiへようこそ&#xa;&#xa;「ここに、話せる場所がある」&#xa;&#xa;[はじめる] ボタン" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="358" width="220" height="104" as="geometry" />
+        </mxCell>
+
+        <!-- Screen 2 -->
+        <mxCell id="screen2_bg" value="" style="rounded=1;fillColor=#EDEAF5;strokeColor=#7B6EA6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="510" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="screen2_title" value="画面② ニックネーム" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="513" width="220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="screen2_content" value="「なんて呼べばいい？」&#xa;&#xa;[テキスト入力] 最大10文字&#xa;ニックネームで大丈夫だよ&#xa;&#xa;[つぎへ] (入力後に有効化)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="538" width="220" height="104" as="geometry" />
+        </mxCell>
+
+        <!-- Screen 3 -->
+        <mxCell id="screen3_bg" value="" style="rounded=1;fillColor=#EDEAF5;strokeColor=#7B6EA6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="690" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="screen3_title" value="画面③ 悩み選択" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="693" width="220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="screen3_content" value="「最近気になっていることは？」&#xa;いくつでも選んでね&#xa;&#xa;💼仕事 🤝人間関係 📚勉強&#xa;🌙孤独 💙自己肯定感 😰不安&#xa;（12種類から複数選択）&#xa;&#xa;[まだわからない] [はなそう]" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="718" width="220" height="124" as="geometry" />
+        </mxCell>
+
+        <!-- Screen 4 -->
+        <mxCell id="screen4_bg" value="" style="rounded=1;fillColor=#EDEAF5;strokeColor=#7B6EA6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="890" width="220" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="screen4_title" value="画面④ 最初のAI会話 ⭐" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="893" width="220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="screen4_content" value="自動でAI挨拶メッセージ送信&#xa;（悩み・ニックネームを文脈注入）&#xa;&#xa;[チャットバブル形式]&#xa;AI: 「〇〇さん、来てくれて&#xa;ありがとう...」&#xa;&#xa;[メッセージ入力欄]&#xa;&#xa;2往復後:&#xa;[アカウントを作って続ける]" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="918" width="220" height="165" as="geometry" />
+        </mxCell>
+
+        <!-- 危機検出分岐 -->
+        <mxCell id="crisis_check" value="危機キーワード&#xa;検出？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="340" y="940" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="crisis_card" value="🚨 CrisisCard表示&#xa;（チャット内inline）&#xa;ホットライン案内&#xa;よりそいホットライン&#xa;0120-279-338" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="540" y="920" width="160" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Register Screen -->
+        <mxCell id="register_bg" value="" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1130" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="register_title" value="登録画面（任意）" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1133" width="220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="register_content" value="メールアドレス不要&#xa;Supabase匿名認証&#xa;（signInAnonymously）&#xa;&#xa;→ プロフィール作成&#xa;→ 会話履歴保存開始" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="1158" width="220" height="104" as="geometry" />
+        </mxCell>
+
+        <!-- ===== 既存ユーザーフロー ===== -->
+        <mxCell id="existing_label" value="🔄 既存ユーザー（完了済み）" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;fontColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="290" width="260" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Main Chat -->
+        <mxCell id="main_chat_bg" value="" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="330" width="260" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="main_chat_title" value="メインチャット画面" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="760" y="333" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="main_chat_content" value="プロフィールから nickname 取得&#xa;「〇〇さん、こんにちは」&#xa;&#xa;「今日はどんなことを話したい？」&#xa;&#xa;[メッセージ入力]&#xa;→ SSEストリーミング応答&#xa;→ タイピングアニメーション&#xa;→ テキストリアルタイム表示&#xa;&#xa;危機検出 → CrisisCard表示" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="358" width="260" height="184" as="geometry" />
+        </mxCell>
+
+        <!-- ===== SSEフロー詳細 ===== -->
+        <mxCell id="sse_bg" value="" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;" vertex="1" parent="1">
+          <mxGeometry x="760" y="600" width="380" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_title" value="SSEストリーミングの詳細フロー" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="760" y="605" width="380" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step1" value="① ユーザーがメッセージ送信" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="635" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step2" value="② POST /api/chat (JSON body)" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="657" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step3" value="③ サーバー: 危機キーワード検出（同期）" style="text;html=1;strokeColor=none;fillColor=#f8cecc;align=left;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="679" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step4" value="④ Claude APIにストリーミングリクエスト" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="701" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step5" value="⑤ SSEイベントをクライアントへ逐次送信:" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=11;spacingLeft=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="723" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_events" value="  data: {&quot;type&quot;:&quot;crisis&quot;, &quot;detected&quot;:true}  ← 危機時のみ&#xa;  data: {&quot;type&quot;:&quot;text&quot;, &quot;delta&quot;:&quot;こん&quot;}&#xa;  data: {&quot;type&quot;:&quot;text&quot;, &quot;delta&quot;:&quot;にちは&quot;}  ← 逐次&#xa;  data: {&quot;type&quot;:&quot;done&quot;, &quot;sessionId&quot;:&quot;...&quot;}" style="text;html=1;strokeColor=none;fillColor=#f0f0f0;align=left;fontSize=10;fontFamily=Courier New;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="748" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step6" value="⑥ 完了後: Supabaseにメッセージ保存" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="835" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sse_step7" value="⑦ useSession hook がdeltaを結合 → リアルタイム表示" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=11;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="770" y="857" width="360" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- ===== 矢印 ===== -->
+        <!-- start → check -->
+        <mxCell id="f1" value="" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="start" target="check_onboarding" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- check → screen1 (NO) -->
+        <mxCell id="f2" value="No（初回）" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" edge="1" source="check_onboarding" target="screen1_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- check → main_chat (YES) -->
+        <mxCell id="f3" value="Yes（既存）" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" source="check_onboarding" target="main_chat_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- screen1 → screen2 -->
+        <mxCell id="f4" value="はじめる" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="screen1_bg" target="screen2_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- screen2 → screen3 -->
+        <mxCell id="f5" value="つぎへ" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="screen2_bg" target="screen3_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- screen3 → screen4 -->
+        <mxCell id="f6" value="はなそう" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="screen3_bg" target="screen4_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- screen4 → crisis_check -->
+        <mxCell id="f7" value="メッセージ送信" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;" edge="1" source="screen4_bg" target="crisis_check" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- crisis_check → crisis_card (YES) -->
+        <mxCell id="f8" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="crisis_check" target="crisis_card" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- screen4 → register -->
+        <mxCell id="f9" value="2往復後 CTA" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="screen4_bg" target="register_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- register → main_chat -->
+        <mxCell id="f10" value="登録完了" style="edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;" edge="1" source="register_bg" target="main_chat_bg" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="1200" />
+              <mxPoint x="530" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 注釈 -->
+        <mxCell id="note1" value="⭐ 価値体験の鉄則:&#xa;アカウント登録は最初の&#xa;会話体験の『後』" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1110" width="160" height="80" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

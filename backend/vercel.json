@@ -1,0 +1,14 @@
+{
+  "framework": "nextjs",
+  "regions": ["nrt1"],
+  "env": {
+    "SUPABASE_URL": "@supabase_url",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase_service_role_key",
+    "ANTHROPIC_API_KEY": "@anthropic_api_key"
+  },
+  "functions": {
+    "app/api/chat/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}

@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: builder   # 開発時はbuilderステージを使用（hot reloadなし）
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - SUPABASE_URL=${SUPABASE_URL}
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    volumes:
+      # ローカルファイル変更をコンテナに反映（開発時）
+      - ./backend:/app
+      - /app/node_modules
+      - /app/.next
+    command: npm run dev
+
+  # ローカル開発用 Supabase（本番はSupabase.comを使用）
+  # 必要な場合のみコメントアウトを解除
+  # supabase:
+  #   image: supabase/postgres:latest
+  #   ports:
+  #     - "5432:5432"
+  #   environment:
+  #     POSTGRES_PASSWORD: postgres

@@ -1,0 +1,168 @@
+<mxfile host="app.diagrams.net" version="21.0.0">
+  <diagram name="システムアーキテクチャ" id="architecture">
+    <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- タイトル -->
+        <mxCell id="title" value="Cocomi システムアーキテクチャ" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="500" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ===== ユーザー ===== -->
+        <mxCell id="user" value="👤 ユーザー&#xa;(iOS / Android)" style="shape=mxgraph.android.phone2;strokeColor=#7B6EA6;fillColor=#EDEAF5;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="100" y="400" width="100" height="160" as="geometry" />
+        </mxCell>
+
+        <!-- ===== Expo App ===== -->
+        <mxCell id="expo_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=30;" vertex="1" parent="1">
+          <mxGeometry x="280" y="280" width="300" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="expo_label" value="📱 Expo App (React Native)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="280" y="285" width="300" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="onboarding" value="オンボーディング&#xa;(4画面)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="325" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="chat_screen" value="チャット画面&#xa;(SSEストリーミング)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="325" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zustand" value="Zustand Store&#xa;(状態管理)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="410" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="supabase_client" value="Supabase Client&#xa;(Auth)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="410" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="expo_router" value="expo-router&#xa;(ファイルベースルーティング)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="480" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="revenuecat" value="RevenueCat SDK&#xa;(¥980/月 課金)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="550" width="260" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ===== Vercel ===== -->
+        <mxCell id="vercel_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#666666;opacity=30;" vertex="1" parent="1">
+          <mxGeometry x="680" y="200" width="300" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="vercel_label" value="▲ Vercel (東京リージョン)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="205" width="300" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="nextjs" value="Next.js 15&#xa;App Router" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#666666;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="245" width="260" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="api_chat" value="POST /api/chat&#xa;SSEストリーミング&#xa;+ 危機検出" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="330" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="api_profile" value="GET/POST&#xa;/api/users/profile&#xa;プロフィール管理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="330" width="120" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="crisis_detector" value="🚨 危機検出&#xa;keywords.ts&#xa;Tier1/2/3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="440" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="system_prompt" value="傾聴モード&#xa;プロンプト生成&#xa;(4層構成)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="440" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="token_budget" value="トークン管理&#xa;最大20メッセージ&#xa;上限制御" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="530" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="supabase_server" value="Supabase Client&#xa;(Service Role)&#xa;RLSバイパス" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="530" width="120" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ===== 外部サービス ===== -->
+        <!-- Supabase -->
+        <mxCell id="supabase_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3dce6a;strokeColor=#23b955;opacity=20;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="200" width="220" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="supabase_label" value="🟢 Supabase&#xa;(ap-northeast-1)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="205" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="postgres" value="PostgreSQL&#xa;profiles / sessions&#xa;messages / checkins" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="245" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="supabase_auth" value="Supabase Auth&#xa;匿名認証対応&#xa;50k MAU無料" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="350" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Claude API -->
+        <mxCell id="claude_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cc6600;strokeColor=#cc6600;opacity=15;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="460" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="claude_label" value="🤖 Claude API (Anthropic)" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="465" width="220" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="claude_sonnet" value="claude-sonnet-4-6&#xa;$3/$15 per MTok&#xa;SSEストリーミング" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="495" width="160" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- RevenueCat -->
+        <mxCell id="revenuecat_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e06666;strokeColor=#cc0000;opacity=15;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="630" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="revenuecat_label" value="💳 RevenueCat" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="635" width="220" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="revenuecat_detail" value="¥980/月 プレミアム&#xa;$2,500 MTRまで無料&#xa;App Store / Google Play" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="665" width="160" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ===== 矢印 ===== -->
+        <!-- ユーザー → Expo -->
+        <mxCell id="arrow_user_expo" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" source="user" target="expo_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Expo → Vercel (HTTPS/SSE) -->
+        <mxCell id="arrow_expo_vercel" value="HTTPS / SSE" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#7B6EA6;fontColor=#7B6EA6;fontStyle=1;" edge="1" source="expo_bg" target="vercel_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Vercel → Supabase -->
+        <mxCell id="arrow_vercel_supabase" value="SQL / RLS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#23b955;fontColor=#23b955;fontStyle=1;" edge="1" source="vercel_bg" target="supabase_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Vercel → Claude -->
+        <mxCell id="arrow_vercel_claude" value="API Call&#xa;(ストリーミング)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#d79b00;fontColor=#d79b00;fontStyle=1;" edge="1" source="vercel_bg" target="claude_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Expo → RevenueCat -->
+        <mxCell id="arrow_expo_rc" value="購入処理" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#b85450;fontColor=#b85450;fontStyle=1;" edge="1" source="expo_bg" target="revenuecat_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Expo → Supabase (Auth) -->
+        <mxCell id="arrow_expo_supabase_auth" value="Auth" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;strokeColor=#23b955;fontColor=#23b955;" edge="1" source="expo_bg" target="supabase_bg" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 凡例 -->
+        <mxCell id="legend_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" vertex="1" parent="1">
+          <mxGeometry x="100" y="700" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_title" value="凡例" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="115" y="705" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend1" value="実線: メインデータフロー" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="115" y="725" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend2" value="破線: 認証フロー" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="115" y="745" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend3" value="🚨 危機検出: サーバーサイドのみ" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="115" y="765" width="210" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend4" value="RLS: 全テーブルで行レベルセキュリティ有効" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="115" y="785" width="210" height="20" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

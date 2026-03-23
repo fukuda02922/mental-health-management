@@ -1,6 +1,9 @@
 import Constants from 'expo-constants';
 
-const BACKEND_URL = (Constants.expoConfig?.extra?.backendUrl as string) ?? 'http://localhost:3000';
+const BACKEND_URL =
+  process.env.EXPO_PUBLIC_BACKEND_URL ||
+  (Constants.expoConfig?.extra?.backendUrl as string) ||
+  'http://localhost:3000';
 
 export interface ChatMessage {
   role: 'user' | 'assistant';

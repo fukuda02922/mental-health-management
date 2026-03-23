@@ -108,7 +108,7 @@ jobs:
 
 ## TODO
 
-- [ ] `supabase link` でプロジェクトをリンク
-- [ ] `.github/workflows/supabase-migrate.yml` を作成
+- [ ] `supabase link` でプロジェクトをリンク（要: `brew install supabase/tap/supabase`）
+- [x] `.github/workflows/supabase-migrate.yml` を作成
 - [ ] GitHub Secrets に `SUPABASE_ACCESS_TOKEN` / `SUPABASE_PROJECT_REF` を設定
-- [ ] 今後のマイグレーションは `supabase migration new` で作成・管理する
+- [x] 今後のマイグレーションは `supabase migration new` で作成・管理する（CLAUDE.md に記載済み）

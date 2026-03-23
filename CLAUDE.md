@@ -85,6 +85,26 @@ supabase migration new <名前>
 supabase db push
 ```
 
+### ⚠️ 初回セットアップ（手動対応が必要）
+
+以下は開発者が手動で一度だけ行う必要がある：
+
+1. **Supabase CLI インストール**（未インストールの場合）
+   ```bash
+   brew install supabase/tap/supabase
+   ```
+
+2. **プロジェクトにリンク**
+   ```bash
+   supabase link --project-ref zwwerofsmfqquljapxiq
+   ```
+
+3. **GitHub Secrets の設定**（GitHub リポジトリ → Settings → Secrets and variables → Actions）
+   - `SUPABASE_ACCESS_TOKEN`: [supabase.com/dashboard/account/tokens](https://supabase.com/dashboard/account/tokens) で発行
+   - `SUPABASE_PROJECT_REF`: `zwwerofsmfqquljapxiq`
+
+   設定後は `supabase/migrations/` へのプッシュで自動マイグレーションが走る（`.github/workflows/supabase-migrate.yml`）。
+
 ---
 
 ## セキュリティルール
